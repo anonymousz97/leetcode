@@ -303,6 +303,7 @@ Current situation
 | [2048-build-array-from-permutation](https://github.com/anonymousz97/leetcode/tree/master/2048-build-array-from-permutation) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/anonymousz97/leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
 | [2551-apply-operations-to-an-array](https://github.com/anonymousz97/leetcode/tree/master/2551-apply-operations-to-an-array) |
+| [3360-stone-removal-game](https://github.com/anonymousz97/leetcode/tree/master/3360-stone-removal-game) |
 | [3434-find-the-number-of-distinct-colors-among-the-balls](https://github.com/anonymousz97/leetcode/tree/master/3434-find-the-number-of-distinct-colors-among-the-balls) |
 ## Design
 |  |
@@ -347,6 +348,7 @@ Current situation
 | [2649-count-total-number-of-colored-cells](https://github.com/anonymousz97/leetcode/tree/master/2649-count-total-number-of-colored-cells) |
 | [2998-count-symmetric-integers](https://github.com/anonymousz97/leetcode/tree/master/2998-count-symmetric-integers) |
 | [3227-find-missing-and-repeated-values](https://github.com/anonymousz97/leetcode/tree/master/3227-find-missing-and-repeated-values) |
+| [3360-stone-removal-game](https://github.com/anonymousz97/leetcode/tree/master/3360-stone-removal-game) |
 ## Number Theory
 |  |
 | ------- |
