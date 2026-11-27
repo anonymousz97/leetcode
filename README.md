@@ -71,6 +71,7 @@ Current situation
 | [3656-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/anonymousz97/leetcode/tree/master/3656-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/anonymousz97/leetcode/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
 | [3685-count-subarrays-of-length-three-with-a-condition](https://github.com/anonymousz97/leetcode/tree/master/3685-count-subarrays-of-length-three-with-a-condition) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/anonymousz97/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String
 |  |
 | ------- |
@@ -162,6 +163,7 @@ Current situation
 | [2221-check-if-a-parentheses-string-can-be-valid](https://github.com/anonymousz97/leetcode/tree/master/2221-check-if-a-parentheses-string-can-be-valid) |
 | [2509-minimize-xor](https://github.com/anonymousz97/leetcode/tree/master/2509-minimize-xor) |
 | [2636-maximum-subsequence-score](https://github.com/anonymousz97/leetcode/tree/master/2636-maximum-subsequence-score) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/anonymousz97/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Counting
 |  |
 | ------- |
@@ -324,6 +326,7 @@ Current situation
 | [0905-length-of-longest-fibonacci-subsequence](https://github.com/anonymousz97/leetcode/tree/master/0905-length-of-longest-fibonacci-subsequence) |
 | [1849-maximum-absolute-sum-of-any-subarray](https://github.com/anonymousz97/leetcode/tree/master/1849-maximum-absolute-sum-of-any-subarray) |
 | [2262-solving-questions-with-brainpower](https://github.com/anonymousz97/leetcode/tree/master/2262-solving-questions-with-brainpower) |
+| [3946-maximum-number-of-items-from-sale-i](https://github.com/anonymousz97/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Two Pointers
 |  |
 | ------- |
