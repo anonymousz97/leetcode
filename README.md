@@ -204,6 +204,7 @@ Current situation
 |  |
 | ------- |
 | [0260-single-number-iii](https://github.com/anonymousz97/leetcode/tree/master/0260-single-number-iii) |
+| [0672-bulb-switcher-ii](https://github.com/anonymousz97/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1993-sum-of-all-subset-xor-totals](https://github.com/anonymousz97/leetcode/tree/master/1993-sum-of-all-subset-xor-totals) |
 | [2308-divide-array-into-equal-pairs](https://github.com/anonymousz97/leetcode/tree/master/2308-divide-array-into-equal-pairs) |
 | [2509-minimize-xor](https://github.com/anonymousz97/leetcode/tree/master/2509-minimize-xor) |
@@ -222,6 +223,7 @@ Current situation
 | [0200-number-of-islands](https://github.com/anonymousz97/leetcode/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/anonymousz97/leetcode/tree/master/0399-evaluate-division) |
 | [0407-trapping-rain-water-ii](https://github.com/anonymousz97/leetcode/tree/master/0407-trapping-rain-water-ii) |
+| [0672-bulb-switcher-ii](https://github.com/anonymousz97/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0820-find-eventual-safe-states](https://github.com/anonymousz97/leetcode/tree/master/0820-find-eventual-safe-states) |
 | [1036-rotting-oranges](https://github.com/anonymousz97/leetcode/tree/master/1036-rotting-oranges) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/anonymousz97/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
@@ -273,6 +275,7 @@ Current situation
 | [0094-binary-tree-inorder-traversal](https://github.com/anonymousz97/leetcode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0200-number-of-islands](https://github.com/anonymousz97/leetcode/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/anonymousz97/leetcode/tree/master/0399-evaluate-division) |
+| [0672-bulb-switcher-ii](https://github.com/anonymousz97/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0820-find-eventual-safe-states](https://github.com/anonymousz97/leetcode/tree/master/0820-find-eventual-safe-states) |
 | [1218-lowest-common-ancestor-of-deepest-leaves](https://github.com/anonymousz97/leetcode/tree/master/1218-lowest-common-ancestor-of-deepest-leaves) |
 | [1396-count-servers-that-communicate](https://github.com/anonymousz97/leetcode/tree/master/1396-count-servers-that-communicate) |
@@ -342,6 +345,7 @@ Current situation
 | ------- |
 | [0319-bulb-switcher](https://github.com/anonymousz97/leetcode/tree/master/0319-bulb-switcher) |
 | [0368-largest-divisible-subset](https://github.com/anonymousz97/leetcode/tree/master/0368-largest-divisible-subset) |
+| [0672-bulb-switcher-ii](https://github.com/anonymousz97/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [0797-rabbits-in-forest](https://github.com/anonymousz97/leetcode/tree/master/0797-rabbits-in-forest) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/anonymousz97/leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1500-count-largest-group](https://github.com/anonymousz97/leetcode/tree/master/1500-count-largest-group) |
