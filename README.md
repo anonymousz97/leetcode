@@ -71,6 +71,7 @@ Current situation
 | [3656-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/anonymousz97/leetcode/tree/master/3656-minimum-number-of-operations-to-make-elements-in-array-distinct) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/anonymousz97/leetcode/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
 | [3685-count-subarrays-of-length-three-with-a-condition](https://github.com/anonymousz97/leetcode/tree/master/3685-count-subarrays-of-length-three-with-a-condition) |
+| [3842-toggle-light-bulbs](https://github.com/anonymousz97/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anonymousz97/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## String
 |  |
@@ -154,6 +155,7 @@ Current situation
 | [3455-minimum-length-of-string-after-operations](https://github.com/anonymousz97/leetcode/tree/master/3455-minimum-length-of-string-after-operations) |
 | [3621-minimum-operations-to-make-array-values-equal-to-k](https://github.com/anonymousz97/leetcode/tree/master/3621-minimum-operations-to-make-array-values-equal-to-k) |
 | [3656-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/anonymousz97/leetcode/tree/master/3656-minimum-number-of-operations-to-make-elements-in-array-distinct) |
+| [3842-toggle-light-bulbs](https://github.com/anonymousz97/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -302,6 +304,7 @@ Current situation
 | [2699-count-the-number-of-fair-pairs](https://github.com/anonymousz97/leetcode/tree/master/2699-count-the-number-of-fair-pairs) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/anonymousz97/leetcode/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3657-check-if-grid-can-be-cut-into-sections](https://github.com/anonymousz97/leetcode/tree/master/3657-check-if-grid-can-be-cut-into-sections) |
+| [3842-toggle-light-bulbs](https://github.com/anonymousz97/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
 |  |
 | ------- |
@@ -311,6 +314,7 @@ Current situation
 | [2551-apply-operations-to-an-array](https://github.com/anonymousz97/leetcode/tree/master/2551-apply-operations-to-an-array) |
 | [3360-stone-removal-game](https://github.com/anonymousz97/leetcode/tree/master/3360-stone-removal-game) |
 | [3434-find-the-number-of-distinct-colors-among-the-balls](https://github.com/anonymousz97/leetcode/tree/master/3434-find-the-number-of-distinct-colors-among-the-balls) |
+| [3842-toggle-light-bulbs](https://github.com/anonymousz97/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Design
 |  |
 | ------- |
