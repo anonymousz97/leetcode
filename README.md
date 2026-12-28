@@ -73,6 +73,7 @@ Current situation
 | [3685-count-subarrays-of-length-three-with-a-condition](https://github.com/anonymousz97/leetcode/tree/master/3685-count-subarrays-of-length-three-with-a-condition) |
 | [3842-toggle-light-bulbs](https://github.com/anonymousz97/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anonymousz97/leetcode/tree/master/3946-maximum-number-of-items-from-sale-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anonymousz97/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String
 |  |
 | ------- |
@@ -104,6 +105,7 @@ Current situation
 | [2145-grid-game](https://github.com/anonymousz97/leetcode/tree/master/2145-grid-game) |
 | [2249-count-the-hidden-sequences](https://github.com/anonymousz97/leetcode/tree/master/2249-count-the-hidden-sequences) |
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/anonymousz97/leetcode/tree/master/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/anonymousz97/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## String Matching
 |  |
 | ------- |
