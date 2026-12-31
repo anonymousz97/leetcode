@@ -407,4 +407,8 @@ Current situation
 |  |
 | ------- |
 | [2050-count-good-numbers](https://github.com/anonymousz97/leetcode/tree/master/2050-count-good-numbers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/anonymousz97/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
