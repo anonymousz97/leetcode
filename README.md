@@ -192,6 +192,7 @@ Current situation
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/anonymousz97/leetcode/tree/master/0278-first-bad-version) |
 | [0450-delete-node-in-a-bst](https://github.com/anonymousz97/leetcode/tree/master/0450-delete-node-in-a-bst) |
 | [1335-maximum-candies-allocated-to-k-children](https://github.com/anonymousz97/leetcode/tree/master/1335-maximum-candies-allocated-to-k-children) |
 | [2614-maximum-count-of-positive-integer-and-negative-integer](https://github.com/anonymousz97/leetcode/tree/master/2614-maximum-count-of-positive-integer-and-negative-integer) |
@@ -411,4 +412,8 @@ Current situation
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/anonymousz97/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anonymousz97/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
